@@ -1,7 +1,7 @@
 # Uvod
 
 ## Svrha
-SRS dokument ima svrhu definiranja zahtjeva i specifikaciju IS za praćenje naruđbi u studentskom restoranu. Dokument bi trebao detaljno opisati sve funkcionalnosti sustava, uvjete korištenja, sigurnosne zahtjeve, interakciju s korisnicima i ostalim dijelovima poslovne infrastrukture. Ovo su osnovne stvari koje će osigurati da svi sudionici imaju jasno razumijevanje i očekivanja od IS-a . Ovaj dokument je namijenjen svim timovima koji će razvijati softversko rješenje. Tu spadaju: projektanti, programeri, testeri, itd. Isto tako ovaj dokument je namijenjen upravi SCVZ-a koji će nadgledati ovaj projekt. 
+SRS dokument ima svrhu definiranja zahtjeva i specifikaciju IS za praćenje naruđbi u studentskom restoranu. Dokument bi trebao detaljno opisati sve osnovne stvari kao što su: funkcionalnosti sustava, uvjete korištenja, sigurnosne zahtjeve, interakciju s korisnicima i ostalim dijelovima poslovne infrastrukture. Ovo su osnovne stvari koje će osigurati da svi sudionici imaju jasno razumijevanje i očekivanja od IS-a . Ovaj dokument je namijenjen svim timovima koji će razvijati softversko rješenje. Tu spadaju: projektanti, programeri, testeri, itd. Isto tako ovaj dokument je namijenjen upravi SCVZ-a koji će nadgledati ovaj projekt. 
 
 
 Opseg
