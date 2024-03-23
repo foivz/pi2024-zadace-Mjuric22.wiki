@@ -1,6 +1,6 @@
-# Korisnički zahtjevi za sustav praćenja narudžbi u studentskom restoranu
-Uvod
-Svrha
+# Uvod
+
+## Svrha
 <Opišite svrhu SRS dokumenta (ne softverskog rješenja). Navedite kome je namijenjen dokument, tj. tko treba dokument čitati i razumjeti.>
 
 
