@@ -4,8 +4,8 @@
 SRS dokument ima svrhu definiranja zahtjeva i specifikaciju IS za praćenje naruđbi u studentskom restoranu. Dokument bi trebao detaljno opisati sve osnovne stvari kao što su: funkcionalnosti sustava, uvjete korištenja, sigurnosne zahtjeve, interakciju s korisnicima i ostalim dijelovima poslovne infrastrukture. Ovo su osnovne stvari koje će osigurati da svi sudionici imaju jasno razumijevanje i očekivanja od IS-a . Ovaj dokument je namijenjen svim timovima koji će razvijati softversko rješenje. Tu spadaju: projektanti, programeri, testeri, itd. Isto tako ovaj dokument je namijenjen upravi SCVZ-a koji će nadgledati ovaj projekt. 
 
 
-Opseg
-<Ukratko objasnite problemsku domenu kojom se rješenje bavi. U kojem kontekstu će se softversko rješenje upotrebljavati? Dajte ime/naziv softverskom rješenju kojim će ga se u ostatku dokumenta moći naslovljavati, te po potrebi verziju. Objasnite radi li se o potpuno novom rješenju ili nadogradnji. Navedite što će softver raditi i što neće raditi. Koje dobrobiti i unaprjeđenja očekujemo da će softversko rješenje donijeti.>
+## Opseg
+Problemska domena kojom se rješenje bavi je sustav za praćenje narudžbi u studentskom restoranu. Softversko rješenje će se upotrebljavati u kontekstu poboljšanja usluga i prehrane za studente u restoranu. Ime softverskog rjšenja koje će se koristiti kroz dokument jest "SZUUP" (Softver za unaprijeđenje usluga i prehrane). SZUUP je  potpuno novo rješenje. SZUUP će omogućiti da studenti sami stvore narudžbe, ocjenjuju te narudžbe, pregledavati će je li studenti imaju pravo pristupa, te će im omogućiti praćenje narudžbi. SZUUP će raditi samo kao podrška te ne će imati nikakvog utjeacaja u samoj pripremi hrane, posluživanju i savjetovanju. SZUUP će dovesti do sljedećih unaprjeđenja: poboljšano i lakše upravljanje narudžbama, povećanje zadovoljstva korisnika, uvođenje recenzija i nagrađivanja, optimizaciju procesa u restoranu te će omogućiti podatke o preferencijama korisnika.
 
 
 Definicije, akronimi i skraćenice
