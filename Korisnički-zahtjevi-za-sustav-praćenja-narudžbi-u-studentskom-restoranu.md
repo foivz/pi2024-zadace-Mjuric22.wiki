@@ -26,10 +26,13 @@ Popis svih bitnih dokumenata, web stranica, standarda i drugih specifikacija koj
 - Dokumentacija studentskog restorana. Interna dokumentacija studentskog restorana, izdana od strane SCVZ-a
 
 ## Struktura dokumenta
-<Ukratko opišite kako je ostatak dokumenta organiziran i što sadrži.>
+Ostatak dokumenta organiziran je u skladu s tipičnom strukturom SRS dokumenta. SLijedi kratak opis kako je dokument organiziran i što sadrži:
+- Uvod: U ovom dijelu nalazi se uvodni opis dokumenta, njegova svrha, opseg te definicije osnovnih pojmova.
+- Opis projekta: Ovaj dio sadrži detaljniji opis projekta. Sadrži sljedeće: njegovu svrhu, kontekst, ciljeve, glavne dionike i korisnike sustava.
+- Zahtjevi: Ovdje su navedeni funkcionalni i nefunkcionalni zahtjevi koji se odnose na softversko rješenje. 
+- Doradit jos kako budem isao 
 
-
-Općeniti opis
+# Općeniti opis
 Perspektiva proizvoda
 <Stavite softversko rješenje u kontekst i odnos s drugim povezanim sustavima. Navedite je li softversko rješenje neovisno i u potpunosti samostalno, ili predstavlja dio većeg sustava (što je čest slučaj), ili je zamjena za neki postojeći sustav. Ako je dio većeg sustava potrebno je staviti u odnos zahtjeve cjelokupnog sustava sa zahtjevima našeg softverskog rješenja, te jasno definirati sučelja između njih.
 Osim odnosa s eventualnim nadređenim sustavom, navesti i vanjske sustavima i softver koji vaše softversko rješenje koristi. To mogu biti npr.: DMBS, operacijski sustav, web servisi i API-ji. 
