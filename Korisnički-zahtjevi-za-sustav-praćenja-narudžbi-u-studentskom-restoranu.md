@@ -9,14 +9,14 @@ Problemska domena kojom se rješenje bavi je sustav za praćenje narudžbi u stu
 
 
 ## Definicije, akronimi i skraćenice
-SRS (Software Requirements Specification): Dokument koji definira zahtjeve i specifikacije softverskog rješenja.
-SZUUP (Softver za unaprijeđenje usluga i prehrane): Naziv softverskog rješenja.
-Ocjena/Recenzija: Proces ocjenjivanja obroka od strane korisnika sustava.
-Narudžba: Zahtjev korisnika za određenim obrokom/menion u restoranu.
-Poklon bodovi/Kuponi: Bodovi/kuponi koje korisnici dobivaju nakon recenzije i koji se mogu koristiti za plaćanje narudžbi.
-ISSP (Informacijski sustav studentskih prava): Sustav koji provjerava valjanost studentskih prava.
-Sustav za izvještavanje: Modul sustava koji omogućuje generiranje različitih izvještaja i analiza.
-Zlouporaba sustava: Neovlašteno korištenje ili manipulacija funkcionalnostima sustava u svrhu vlastite koristi ili štete drugima.
+- SRS (Software Requirements Specification): Dokument koji definira zahtjeve i specifikacije softverskog rješenja.
+- SZUUP (Softver za unaprijeđenje usluga i prehrane): Naziv softverskog rješenja.
+- Ocjena/Recenzija: Proces ocjenjivanja obroka od strane korisnika sustava.
+- Narudžba: Zahtjev korisnika za određenim obrokom/menion u restoranu.
+- Poklon bodovi/Kuponi: Bodovi/kuponi koje korisnici dobivaju nakon recenzije i koji se mogu koristiti za plaćanje narudžbi.
+- ISSP (Informacijski sustav studentskih prava): Sustav koji provjerava valjanost studentskih prava.
+- Sustav za izvještavanje: Modul sustava koji omogućuje generiranje različitih izvještaja i analiza.
+- Zlouporaba sustava: Neovlašteno korištenje ili manipulacija funkcionalnostima sustava u svrhu vlastite koristi ili štete drugima.
 
 Reference
 <Referencirajte sve dokumente, web stranice, standarde, druge specifikacije koji se spominju u SRS-u.>
