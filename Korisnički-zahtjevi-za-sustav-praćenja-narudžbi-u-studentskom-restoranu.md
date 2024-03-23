@@ -33,10 +33,11 @@ Ostatak dokumenta organiziran je u skladu s tipičnom strukturom SRS dokumenta. 
 - Doradit jos kako budem isao 
 
 # Općeniti opis
-Perspektiva proizvoda
-<Stavite softversko rješenje u kontekst i odnos s drugim povezanim sustavima. Navedite je li softversko rješenje neovisno i u potpunosti samostalno, ili predstavlja dio većeg sustava (što je čest slučaj), ili je zamjena za neki postojeći sustav. Ako je dio većeg sustava potrebno je staviti u odnos zahtjeve cjelokupnog sustava sa zahtjevima našeg softverskog rješenja, te jasno definirati sučelja između njih.
-Osim odnosa s eventualnim nadređenim sustavom, navesti i vanjske sustavima i softver koji vaše softversko rješenje koristi. To mogu biti npr.: DMBS, operacijski sustav, web servisi i API-ji. 
-U slučaju da softversko rješenje izravno koristi hardver i komunikacijske tehnologije opišite i značajke sučelja s njima (vrsta hardvera, port, komunikacijski protokoli, bluetooth, NFC, IC, TCP, format razmjene podataka i sl.).>
+
+## Perspektiva proizvoda
+SZUUP je softversko rješenje koje će biti dio većeg sustava. Biti će implementiran u sustav SCVZ-a. SZUUP unutar cijelog SCVZ sustava će biti usmjeren na upravljanje narudžbama i recenzijama u studentskom restoranu. Iako je sustav samostalan (u dijelu studentskog restorana) on će imati sučelje s drugim sustavima te će koristiti vanjske sustave i softver.
+
+
 
 
 Funkcije proizvoda
