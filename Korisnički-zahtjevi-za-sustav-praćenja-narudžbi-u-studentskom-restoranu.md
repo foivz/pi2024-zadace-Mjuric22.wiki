@@ -5,12 +5,18 @@ SRS dokument ima svrhu definiranja zahtjeva i specifikaciju IS za praćenje naru
 
 
 ## Opseg
-Problemska domena kojom se rješenje bavi je sustav za praćenje narudžbi u studentskom restoranu. Softversko rješenje će se upotrebljavati u smislu poboljšanja usluga i prehrane za studente u restoranu. Ime softverskog rjšenja koje će se koristiti kroz dokument jest "SZUUP" (Softver za unaprijeđenje usluga i prehrane). SZUUP je  potpuno novo rješenje. SZUUP će omogućiti da studenti sami stvore narudžbe, ocjenjuju te narudžbe, pregledavati će je li studenti imaju pravo pristupa, te će im omogućiti praćenje narudžbi. SZUUP će raditi samo kao podrška te ne će imati nikakvog utjeacaja u samoj pripremi hrane, posluživanju i ocjenjivanju. SZUUP će dovesti do sljedećih unaprjeđenja: poboljšano i lakše upravljanje narudžbama, povećanje zadovoljstva korisnika, uvođenje recenzija i nagrađivanja, optimizaciju procesa u restoranu te će omogućiti podatke o preferencijama korisnika.
+Problemska domena kojom se rješenje bavi je sustav za praćenje narudžbi u studentskom restoranu. Softversko rješenje će se upotrebljavati u smislu poboljšanja usluga i prehrane za studente u restoranu. Ime softverskog rjšenja koje će se koristiti kroz dokument jest "SZUUP". SZUUP je  potpuno novo rješenje. SZUUP će omogućiti da studenti sami stvore narudžbe, ocjenjuju te narudžbe, pregledavati će je li studenti imaju pravo pristupa, te će im omogućiti praćenje narudžbi. SZUUP će raditi samo kao podrška te ne će imati nikakvog utjeacaja u samoj pripremi hrane, posluživanju i ocjenjivanju. SZUUP će dovesti do sljedećih unaprjeđenja: poboljšano i lakše upravljanje narudžbama, povećanje zadovoljstva korisnika, uvođenje recenzija i nagrađivanja, optimizaciju procesa u restoranu te će omogućiti podatke o preferencijama korisnika.
 
 
-Definicije, akronimi i skraćenice
-<Definirajte osnovne pojmove, akronime i skraćenice koji se koriste u specifikaciji, a koje su potrebne da bi se moglo ispravno razumjeti SRS dokument.>
-
+## Definicije, akronimi i skraćenice
+SRS (Software Requirements Specification): Dokument koji definira zahtjeve i specifikacije softverskog rješenja.
+SZUUP (Softver za unaprijeđenje usluga i prehrane): Naziv softverskog rješenja.
+Ocjena/Recenzija: Proces ocjenjivanja obroka od strane korisnika sustava.
+Narudžba: Zahtjev korisnika za određenim obrokom/menion u restoranu.
+Poklon bodovi/Kuponi: Bodovi/kuponi koje korisnici dobivaju nakon recenzije i koji se mogu koristiti za plaćanje narudžbi.
+ISSP (Informacijski sustav studentskih prava): Sustav koji provjerava valjanost studentskih prava.
+Sustav za izvještavanje: Modul sustava koji omogućuje generiranje različitih izvještaja i analiza.
+Zlouporaba sustava: Neovlašteno korištenje ili manipulacija funkcionalnostima sustava u svrhu vlastite koristi ili štete drugima.
 
 Reference
 <Referencirajte sve dokumente, web stranice, standarde, druge specifikacije koji se spominju u SRS-u.>
