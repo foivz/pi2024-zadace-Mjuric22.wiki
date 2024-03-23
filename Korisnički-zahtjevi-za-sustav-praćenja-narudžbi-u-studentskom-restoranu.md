@@ -18,9 +18,12 @@ Problemska domena kojom se rješenje bavi je sustav za praćenje narudžbi u stu
 - Sustav za izvještavanje: Modul sustava koji omogućuje generiranje različitih izvještaja i analiza.
 - Zlouporaba sustava: Neovlašteno korištenje ili manipulacija funkcionalnostima sustava u svrhu vlastite koristi ili štete drugima.
 
-Reference
-<Referencirajte sve dokumente, web stranice, standarde, druge specifikacije koji se spominju u SRS-u.>
-
+## Reference
+Popis svih relevantnih dokumenata, web stranica, standarda i drugih specifikacija koji se spominju u SRS dokumentu:
+- Informacijski sustav studentskih prava (ISSP), Službena web stranica: [www.issp.hr](https://chat.openai.com/c/www.issp.hr)
+- IEEE Standard for Software Requirements Specifications (IEEE Std 830-1998), IEEE standardni dokument: [IEEE Std 830-1998, (https://ieeexplore.ieee.org/document/720574)
+- SZUUP - Specifikacija projekta. Interni dokument projekta "SZUUP"
+- Dokumentacija studentskog restorana. Interna dokumentacija studentskog restorana, izdana od strane Studentskog centra Varaždin
 
 Struktura dokumenta
 <Ukratko opišite kako je ostatak dokumenta organiziran i što sadrži.>
