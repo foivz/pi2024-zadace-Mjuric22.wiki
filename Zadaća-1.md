@@ -1,1 +1,1 @@
-# Korisnički zahtjevi za sustav za praćenje narudžbi u studentskom restoranu
+# Korisnički zahtjevi za sustav praćenja narudžbi u studentskom restoranu
