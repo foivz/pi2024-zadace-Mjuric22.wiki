@@ -23,9 +23,9 @@ Popis svih bitnih dokumenata, web stranica, standarda i drugih specifikacija koj
 - Informacijski sustav studentskih prava (ISSP). Službena web stranica: [www.issp.hr](https://issp.srce.hr)
 - IEEE Standard for Software Requirements Specifications (IEEE Std 830-1998). IEEE standardni dokument: [IEEE Std 830-1998, (https://ieeexplore.ieee.org/document/720574)
 - SZUUP - Specifikacija projekta. Interni dokument projekta "SZUUP"
-- Dokumentacija studentskog restorana. Interna dokumentacija studentskog restorana, izdana od strane Studentskog centra Varaždin
+- Dokumentacija studentskog restorana. Interna dokumentacija studentskog restorana, izdana od strane SCVZ-a
 
-Struktura dokumenta
+## Struktura dokumenta
 <Ukratko opišite kako je ostatak dokumenta organiziran i što sadrži.>
 
 
