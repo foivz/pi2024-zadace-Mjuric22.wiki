@@ -111,6 +111,8 @@ Način provjere | Provjeriti je li studentima omogućen pregled jelovnika putem 
 Prioritet [1-5] | 2
 Izvor | Specifikacija projekta
 
+
+Skica zaslona prikaza jelovnika: https://github.com/foivz/pi2024-zadace-Mjuric22/blob/master/Documentation/a7f9f3a1-291d-4881-8e03-e7ec206bba0f.jpg
 Identifikator | FZ-5
 -|-
 Zahtjev | Sustav će omogućiti studentima ocjenjivanje obroka nakon što su ga naručili i pojeli.
