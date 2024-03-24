@@ -53,7 +53,8 @@ Glavne funkcije koje bi naše softversko rješenje tbalo imati su:
 
 
 ## Karakteristike korisnika
-<Identificirajte grupe/uloge korisnika za koje očekujemo da će koristiti softversko rješenje (npr. nastavnik, profesor, administrator, blagajnica, bankovni službenik, računovođa, …). Navedite opće karakteristike identificiranih korisnika, navedite po čemu se oni razlikuju. To može uključivati razinu obrazovanja, iskustva, računalne i tehničke pismenosti, zatim predviđenu učestalost korištenja softverskog rješenja, razinu dodijeljenih dozvola, skupa funkcija softvera kojeg će koristiti.>
+Neke grupe korisnika koji će koristiti softversko rješenje su: studenti, zaposlenici, neki administratori.
+-- Studenti: - dadad 
 
 
 Ograničenja
