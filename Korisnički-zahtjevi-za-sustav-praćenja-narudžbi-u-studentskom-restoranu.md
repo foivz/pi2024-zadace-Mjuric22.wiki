@@ -18,12 +18,14 @@ Problemska domena kojom se rješenje bavi je sustav za praćenje narudžbi u stu
 - Sustav za izvještavanje: Modul sustava koji omogućuje generiranje različitih izvještaja i analiza.
 - Zlouporaba sustava: Neovlašteno korištenje ili manipulacija funkcionalnostima sustava u svrhu vlastite koristi ili štete drugima.
 
+
 ## Reference
 Popis svih bitnih dokumenata, web stranica, standarda i drugih specifikacija koji se spominju u SRS dokumentu:
 - Informacijski sustav studentskih prava (ISSP). Službena web stranica: [www.issp.hr](https://issp.srce.hr)
 - IEEE Standard for Software Requirements Specifications (IEEE Std 830-1998). IEEE standardni dokument: [IEEE Std 830-1998, (https://ieeexplore.ieee.org/document/720574)
 - SZUUP - Specifikacija projekta. Interni dokument projekta "SZUUP"
 - Dokumentacija studentskog restorana. Interna dokumentacija studentskog restorana, izdana od strane SCVZ-a
+
 
 ## Struktura dokumenta
 Ostatak dokumenta organiziran je u skladu s tipičnom strukturom SRS dokumenta. SLijedi kratak opis kako je dokument organiziran i što sadrži:
@@ -32,15 +34,15 @@ Ostatak dokumenta organiziran je u skladu s tipičnom strukturom SRS dokumenta. 
 - Zahtjevi: Ovdje su navedeni funkcionalni i nefunkcionalni zahtjevi koji se odnose na softversko rješenje. 
 - Doradit jos kako budem isao 
 
+
 # Općeniti opis
+
 
 ## Perspektiva proizvoda
 SZUUP je softversko rješenje koje će biti dio većeg sustava. Biti će implementiran u veći sustav SCVZ. SZUUP unutar cijelog SCVZ sustava će biti usmjeren na upravljanje narudžbama i recenzijama u studentskom restoranu. Iako je sustav samostalan (u dijelu studentskog restorana) on će imati sučelje s drugim sustavima te će koristiti vanjske sustave i softver. Odnos zahtjeva cjelokupnog sustava i našeg softverskog rješenja su spojeni. Odnosno npr. SZUUP će biti spojen s ISSP sustavnom kako bi mogao provjeravati valjanost podataka s kojima se studenti prijavljuju u sustav, naše softversko rješenje će isto tako biti spojeno sa SCVZ. Neki od vanjskih sustava ili softvera koje će SZUUP koristiti su neke baze podataka koje bi služile za spremanje narudžbi, baze podataka gdje bi bili pohraneni svi meni i ostali proizvodi. Koristiti će i web servise ili API-je za dodjeljivanje kupona studentima koji su odradili ocjenjivanje. Također koristit će se neki web servisi ili API-ji koji će služiti za plaćanje narudžbi. Te naposljetku neki OS koji služi za samo pokretanje SZUUP-a. U slučaju da se koristi neka vrsta hardvera ili komunikacijskih tehnologija, onda bi mogli koristiti TCP/IP protokole kako bi  komunicirali sa poslužiteljom. Isto tako moguće da bi se koristilo i NFC za karitčno ili mobilno plaćanje.
 
 
-
-
-Funkcije proizvoda
+## Funkcije proizvoda
 <Navedite glavne funkcije koje softversko rješenje treba sadržavati, bez ulaženja u detalje svake od tih funkcija (detaljni zahtjevi će biti sadržani u poglavlju 3). Funkcije trebaju biti organizirane i opisane na način da već pri prvom čitanju budu razumljive svim čitateljima dokumenta, uključujući i naručitelja/korisnika. Za formulaciju funkcija softverskog rješenja na ovoj razini može poslužiti specifikacija više razine, npr. specifikacija korisničkih zahtjeva (ako postoji).>
 
 
