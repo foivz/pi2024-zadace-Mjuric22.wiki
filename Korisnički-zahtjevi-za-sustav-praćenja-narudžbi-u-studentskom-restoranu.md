@@ -92,6 +92,9 @@ Način provjere | Provjeriti ako student unese svoje korisničke podatke je li u
 Prioritet [1-5] | 1
 Izvor | Specifikacija projekta
 
+
+Skica za prijavu u sustav: https://github.com/foivz/pi2024-zadace-Mjuric22/blob/master/Documentation/66309495-7a61-4e27-b9ec-0ca203954198.jpg
+
 Identifikator | FZ-3
 -|-
 Zahtjev | Sustav će omogućiti prikaz svih narudžbi u realnom vremenu.
