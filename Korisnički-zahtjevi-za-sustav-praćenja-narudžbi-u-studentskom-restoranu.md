@@ -9,7 +9,6 @@ Problemska domena kojom se rješenje bavi je sustav za praćenje narudžbi u stu
 
 
 ## 1.3. Definicije, akronimi i skraćenice
-- SRS (Software Requirements Specification): Dokument koji definira zahtjeve i specifikacije softverskog rješenja.
 - SZUUP (Softver za unaprijeđenje usluga i prehrane): Naziv softverskog rješenja.
 - Ocjena/Recenzija: Proces ocjenjivanja obroka od strane korisnika sustava.
 - Narudžba: Zahtjev korisnika za određenim obrokom/menion u restoranu.
