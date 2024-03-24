@@ -77,10 +77,10 @@ Jedan dodatni aspekt koji pada na pamet bi bio:
 - Korisnička podrška. Trebalo bi razmotriti kako da se pruži potrebne korisničke podrške i rješavanje problema korisnika, ako ih ima. Isto tako ako je potrebno kontaktiranje podrške. Tiskanje ili neki online priručnici za korištenje softverskog rješenja, često postavljana pitanja i sl.
 
 # Funkcionalni zahtjevi
-Identifikator | FZ1
+Identifikator | FZ-1
 -|-
-Zahtjev | F
-Obrazloženje | E
-način provjere | F
+Zahtjev | Sustav će omogućiti prijavu korisnika putem korisničkog sučelja.
+Obrazloženje | Prijava omogućuje korisnicima pristup funkcionalnostima sustava.
+način provjere | Provjeriti je li korisnicima omogućena prijava putem UI-a i je li njihov korisnički račun uspješno stvoren u sustavu.
 Prioritet [1-5] | 1
-Izvor | SCVZ
+Izvor | Specifikacija projekta
