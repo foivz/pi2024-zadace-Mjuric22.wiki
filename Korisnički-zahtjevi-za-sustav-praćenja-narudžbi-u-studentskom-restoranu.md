@@ -69,11 +69,11 @@ Neki aspekti koji mogu djelovati ograničavajuće na razvoj softverskog rješenj
 ## Pretpostavke i ovisnosti
 Nekoliko pretpostavki i otvorenih pitanja koji mogu utjecati na zahtjeve navedene u dokumentu:
 - Postoji mogućnost da se zakonski propisi vezani za zaštitu osobnih podataka promijene ili ažuriraju. Te otovreno pitanje bi bilo: kako će promjene u zakonskoj regulativi utjecati na zahtjeve vezane uz sigurnost i zaštitu podataka u softverskom rješenju?
-- Moguće je da će korisničke potrebe i preferencije evoluirati tijekom vremena. Otvoreno pitanje je: kako će potencijalne promjene u korisničkim potrebama i očekivanjima utjecati na zahtjeve vezane uz funkcionalnosti i korisničko iskustvo softverskog rješenja?
+- Moguće je da će korisničke potrebe i preferencije evoluirati tijekom vremena. Otvoreno pitanje je: kako će potencijalne promjene u korisničkim potrebama i očekivanjima utjecati na zahtjeve vezane uz funkcionalnosti softverskog rješenja?
 - Promjene u financijskim okolnostima  ili budžetu mogu utjecati na raspoloživi proračun za razvoj softvera. Otvoreno pitanje je: kako bi promjene u budžetu utjecale na prioritetizaciju zahtjeva i opseg projekta?
 
 ## Ostalo
 Jedan dodatni aspekt koji pada na pamet bi bio:
-- Korisnička podrška. Trebalo bi razmotriti kako da se pruži potrebne korisničke podrške i rješavanje problema korisnika, ako ih ima. Isto tako ako je potrebno kontaktiranje podrške. Tiskanje ili neki online priručnici za korištenje online rješenja, često postavljana pitanja i sl.
+- Korisnička podrška. Trebalo bi razmotriti kako da se pruži potrebne korisničke podrške i rješavanje problema korisnika, ako ih ima. Isto tako ako je potrebno kontaktiranje podrške. Tiskanje ili neki online priručnici za korištenje softverskog rješenja, često postavljana pitanja i sl.
 
 
