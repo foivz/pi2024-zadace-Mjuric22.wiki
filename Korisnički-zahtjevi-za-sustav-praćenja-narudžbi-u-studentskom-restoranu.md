@@ -126,6 +126,22 @@ Izvor | Specifikacija projekta
 
 Identifikator | FZ-7
 -|-
+Zahtjev | Sustav će omogućiti unos novih jela u jelovnik.
+Obrazloženje | Unos novih jela omogućuje restoranu ažuriranje jelovnika i prilagodbu ponude prema potrebama korisnika.
+Način provjere | Provjeriti je li zaposlenicima restorana omogućen unos novih jela u sustav te je li unos uspješno spremljen.
+Prioritet [1-5] | 2
+Izvor | Specifikacija projekta
+
+Identifikator | FZ-8
+-|-
+Zahtjev | Sustav će omogućiti prikaz statističkih podataka o ocjenama obroka po danima/tjednima/mjesecima.
+Obrazloženje | Prikaz statističkih podataka omogućuje restoranu uvid u trendove u ocjenama obroka.
+Način provjere | Provjeriti je li sustav omogućio prikaz statističkih podataka o ocjenama obroka po odabranom vremenskom razdoblju.
+Prioritet [1-5] | 2
+Izvor | Specifikacija projekta
+
+Identifikator | FZ-7
+-|-
 Zahtjev | Sustav će omogućiti generiranje izvještaja s podacima ocjena obroka.
 Obrazloženje | Izvještaji pružaju restoranu uvid u preferencije korisnika te pomažu u donošenju odluka oko održavanja pojedinih obroka.
 Način provjere | Provjeriti je li sustav omogućio generiranje izvještaja o ocjenama obroka.
