@@ -81,6 +81,6 @@ Identifikator | FZ-1
 -|-
 Zahtjev | Sustav će omogućiti prijavu korisnika putem korisničkog sučelja.
 Obrazloženje | Prijava omogućuje korisnicima pristup funkcionalnostima sustava.
-način provjere | Provjeriti je li korisnicima omogućena prijava putem UI-a i je li njihov korisnički račun uspješno stvoren u sustavu.
+Način provjere | Provjeriti ako student unese svoje korisničke podatke je li uspješno prijavljen u sustav. Ukoliko nije uspješno prijavljen vraća se na početnu stranicu i ponavlja unos.
 Prioritet [1-5] | 1
 Izvor | Specifikacija projekta
