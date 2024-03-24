@@ -54,7 +54,9 @@ Glavne funkcije koje bi naše softversko rješenje tbalo imati su:
 
 ## Karakteristike korisnika
 Neke grupe korisnika koji će koristiti softversko rješenje su: studenti, zaposlenici, neki administratori.
--- Studenti: - dadad 
+- Studenti: Neke opće karakteristike su korištenje usluga koje nudi menza, idu na fakultet. Razlike između studenata su: različite razine računalne pismenosti, iskustva u raznim područjima života, obrazovanje. Predviđena učestalost korištenja softverskog rješenja jest varirajuća. Neki student može koristiti jednom svakodnevno dok neki mogu koristiti i više puta u danu. Razina dozvola jest najniža. Omogućeno im je samo korištenje rješenja za stvaranje i upravljanje vlastitim narudžbama te davanje recenzija. Neke funkcije koje će koristiti su: upravljanje narudžbama, recenziranje/bodovanje, povratna informacija.
+- Zaposlenici: Opće karakteristike su rad u studentskom restoranu. Mogu se razlikovati prema radnom iskustvu, stažu i tehničkoj pismenosti. Neki zaposlenici su potpuno nepismeni s tehnologijom, dok drugi imaju neke računalne vještine. Predviđena učestalost korištenja softverskog rješenja jest da će uaposlenici koristiti sustav tijekom radnog vremena, svakodnevno. Razina dozvola jest srednja. Zaposlenici će imati pristup upravljanju narudžbama, praćenje statusa narudžbi, te evidenciju uobičajenih narudžbi. Neke funkcije koje će koristiti su: tjedni plan, upravljanje narudžbama.
+- Administratori: Opće karakteristike jesu da su oni osobe odgovorne za održavanje i administraciju softverskog rješenja. Razlike su različite napredne tehničke vještine i iskustvo. Predviđena učestalost korištenja je da administratori će koristiti sustav prema potrebi. Razina dozvola je najveća. Administratori će imati pristup svim funkcijama sustava, uključujući administraciju korisnika, postavki sustava i sigurnosti. Neke funkcije koje će koristiti su sve moguće funkcije softverskog rješenja.
 
 
 Ograničenja
