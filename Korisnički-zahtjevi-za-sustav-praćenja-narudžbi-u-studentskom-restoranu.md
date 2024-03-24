@@ -177,3 +177,14 @@ U inicijalnoj verziji softvera planira se realizacija svih funkcionalnih zahtjev
 - NZF-6 Softver će implementirati sustav autentikacije koji omogućuje samo ovlaštenim korisnicima (nastavnicima) pristup rezultatima praćenja studenata.
 
 # 5. Skice zaslona
+## 5.1. Skica zaslona prijave studenta
+![image](https://github.com/foivz/pi2024-zadace-Mjuric22/assets/162472875/c8e649c6-d8d2-4097-a931-4b715c5603e6)
+
+## 5.2. Skica zaslona ocjenjivanja jela
+![image](https://github.com/foivz/pi2024-zadace-Mjuric22/assets/162472875/c2299fa9-16bb-42ce-a500-e073b2224e0e)
+
+## 5.3. Skica zaslona jelovnika
+![image](https://github.com/foivz/pi2024-zadace-Mjuric22/assets/162472875/5dfc3a67-8843-41b6-b2de-d36fea7b3cb8)
+
+## 5.4. Skica zaslona meni-a
+![image](https://github.com/foivz/pi2024-zadace-Mjuric22/assets/162472875/b346a106-d13e-4923-8b25-0949c13a3651)
