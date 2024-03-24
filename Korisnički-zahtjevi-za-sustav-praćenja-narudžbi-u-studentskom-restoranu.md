@@ -46,7 +46,10 @@ SZUUP je softversko rješenje koje će biti dio većeg sustava. Biti će impleme
 Glavne funkcije koje bi naše softversko rješenje tbalo imati su:
 - Upravljanje narudžbama: Trebalo bi se omogućiti korisnicima da mogu kreirati, obrisati i pregledati narudžbe koje su krirali. Sve narudžbe koje su u kreirane sustavu i predane u proizvodnju bi se trebale pratiti kako bi studenti i zaposlenici znali koje je stanje pojedine narudžbe.
 - Recenziranje/bodovanje: Treba se dopustiti studentima koji su naručili neku narudžbu da je mogu i ocjeniti na tamelju okusa i količine (studenti mogu samo ocjeniti narudžbu koju su naručili). Te potrebno je omogučiti postavljanje komentara.
-- Provjera korisnika: 
+- Provjera korisnika: Potrebno je postaviti provjeru podataka za svaku prijavu u sustav. Provjera će se obavljati uz pomoć X-ice ili JMBAG-a te dodjeljene lozinke.
+- Dijeljenje kupona: Za svako racenziranje/bodovanje narudžbe potrebno je tom studentu dodjeliti kupone za buduće narudžbe u menzi.
+- Povratna informacija: Pružanje zaposlenicima povratne informacije na sva jela, kako bi se meni koji imaju ocjenu manju od tražene maknli.
+- Tjedni plan: Kalendar na kojem piše koji su meni dostupni za pojedini dan.
 
 
 Karakteristike korisnika
