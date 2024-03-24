@@ -100,3 +100,11 @@ Obrazloženje | Prijava omogućuje studentima pristup funkcionalnostima sustava.
 Način provjere | Provjeriti ako student unese svoje korisničke podatke je li uspješno prijavljen u sustav. Ukoliko nije uspješno prijavljen vraća se na početnu stranicu i ponavlja unos.
 Prioritet [1-5] | 1
 Izvor | Specifikacija projekta
+
+Identifikator | FZ-4
+-|-
+Zahtjev | Sustav će omogućiti zaposlenicima restorana praćenje statusa narudžbi i njihovo evidentiranje.
+Obrazloženje | Praćenje statusa narudžbi omogućuje bolju i učinkovitu organizaciju rada u restoranu te bržu isporuku narudžbi.
+Način provjere | Provjeriti je li zaposlenicima omogućen pristup statusu narudžbi te njegovom mijenjanju. Isto tako provjeriti je li evidencija narudžbi povezana s identifikacijskim brojem korisnika.
+Prioritet [1-5] | 1
+Izvor | Specifikacija projekta
