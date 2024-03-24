@@ -132,6 +132,9 @@ Način provjere | Provjeriti je li zaposlenicima restorana omogućen unos novih 
 Prioritet [1-5] | 2
 Izvor | Specifikacija projekta
 
+
+Skica zaslona za unos novih jela: https://github.com/foivz/pi2024-zadace-Mjuric22/blob/master/Documentation/48dfb73c-eb18-4cf3-a8ca-03e75a86acab.jpg
+
 Identifikator | FZ-8
 -|-
 Zahtjev | Sustav će omogućiti prikaz statističkih podataka o ocjenama obroka po danima/tjednima/mjesecima.
