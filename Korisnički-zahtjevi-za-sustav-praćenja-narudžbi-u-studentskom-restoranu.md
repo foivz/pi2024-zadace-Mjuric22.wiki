@@ -125,3 +125,18 @@ Način provjere | Provjeriti je li sustav automatski dodijelio poklon bodove kor
 Prioritet [1-5] | 2
 Izvor | Specifikacija projekta
 
+Identifikator | FZ-7
+-|-
+Zahtjev | Sustav će omogućiti generiranje izvještaja o statističkim podacima ocjena obroka.
+Obrazloženje | Izvještaji pružaju restoranu uvid u preferencije korisnika te pomažu u donošenju odluka oko održavanja pojedinih obroka.
+Način provjere | Provjeriti je li sustav omogućio generiranje izvještaja o ocjenama obroka.
+Prioritet [1-5] | 3
+Izvor | Specifikacija projekta
+
+Identifikator | FZ-8
+-|-
+Zahtjev | Sustav će omogućiti studentima korištenje poklon bodova za plaćanje narudžbi hrane.
+Obrazloženje | Korištenje poklon bodova pruža korisnicima mogućnost besplatnog ili popusta na narudžbu hrane.
+Način provjere | Provjeriti je li sustav omogućio korištenje poklon bodova prilikom plaćanja narudžbi te je li saldo bodova uspješno umanjen pri kupnji.
+Prioritet [1-5] | 3
+Izvor | Specifikacija projekta
