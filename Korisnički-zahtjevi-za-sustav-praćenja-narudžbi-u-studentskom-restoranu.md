@@ -175,3 +175,5 @@ U inicijalnoj verziji softvera planira se realizacija svih funkcionalnih zahtjev
 
 ## 4.5.	Sigurnost i privatnost
 - NZF-6 Softver će implementirati sustav autentikacije koji omogućuje samo ovlaštenim korisnicima (nastavnicima) pristup rezultatima praćenja studenata.
+
+# 5. Skice zaslona
