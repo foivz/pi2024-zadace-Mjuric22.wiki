@@ -141,4 +141,6 @@ Prioritet [1-5] | 3
 Izvor | Specifikacija projekta
 
 ## 3.1. Dinamika realizacije zahtjeva
-U inicijalnoj verziji softvera planira se realizacija svih funkcionalnih zahtjeva navedenih kako bi se osigurala osnovna funkcionalnost sustava. 
+U inicijalnoj verziji softvera planira se realizacija svih funkcionalnih zahtjeva navedenih kako bi se osigurala osnovna funkcionalnost sustava.
+
+# 4. Nefunkcionalni zahtjevi 
