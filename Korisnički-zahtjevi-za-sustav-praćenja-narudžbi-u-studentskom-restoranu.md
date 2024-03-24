@@ -139,3 +139,6 @@ Obrazloženje | Korištenje poklon bodova pruža korisnicima mogućnost besplatn
 Način provjere | Provjeriti je li sustav omogućio korištenje poklon bodova prilikom plaćanja narudžbi te je li saldo bodova uspješno umanjen pri kupnji.
 Prioritet [1-5] | 3
 Izvor | Specifikacija projekta
+
+## 3.1. Dinamika realizacije zahtjeva
+U inicijalnoj verziji softvera planira se realizacija svih funkcionalnih zahtjeva navedenih kako bi se osigurala osnovna funkcionalnost sustava. 
