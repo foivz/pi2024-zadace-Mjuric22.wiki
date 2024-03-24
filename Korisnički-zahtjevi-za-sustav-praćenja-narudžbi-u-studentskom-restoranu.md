@@ -43,7 +43,10 @@ SZUUP je softversko rješenje koje će biti dio većeg sustava. Biti će impleme
 
 
 ## Funkcije proizvoda
-<Navedite glavne funkcije koje softversko rješenje treba sadržavati, bez ulaženja u detalje svake od tih funkcija (detaljni zahtjevi će biti sadržani u poglavlju 3). Funkcije trebaju biti organizirane i opisane na način da već pri prvom čitanju budu razumljive svim čitateljima dokumenta, uključujući i naručitelja/korisnika. Za formulaciju funkcija softverskog rješenja na ovoj razini može poslužiti specifikacija više razine, npr. specifikacija korisničkih zahtjeva (ako postoji).>
+Glavne funkcije koje bi naše softversko rješenje tbalo imati su:
+- Upravljanje narudžbama: Trebalo bi se omogućiti korisnicima da mogu kreirati, obrisati i pregledati narudžbe koje su krirali. Sve narudžbe koje su u kreirane sustavu i predane u proizvodnju bi se trebale pratiti kako bi studenti i zaposlenici znali koje je stanje pojedine narudžbe.
+- Recenziranje/bodovanje: Treba se dopustiti studentima koji su naručili neku narudžbu da je mogu i ocjeniti na tamelju okusa i količine (studenti mogu samo ocjeniti narudžbu koju su naručili). Te potrebno je omogučiti postavljanje komentara.
+- Provjera korisnika: 
 
 
 Karakteristike korisnika
