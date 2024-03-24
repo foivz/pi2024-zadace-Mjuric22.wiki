@@ -87,16 +87,16 @@ Izvor | Specifikacija projekta
 
 Identifikator | FZ-2
 -|-
-Zahtjev | Sustav će omogućiti korisnicima kreiranje narudžbi iz dostupnog jelovnika za dan.
-Obrazloženje | Kreiranje narudžbi omogućuje korisnicima da naruče hranu koju žele  iz današnjeg jelovnika.
-Način provjere | Provjeriti jesu li korisnici uspješno kreirali narudžbe te je li njihova narudžba uspješno spremljena u sustavu.
+Zahtjev | Sustav će omogućiti studentima kreiranje narudžbi iz dostupnog jelovnika za dan.
+Obrazloženje | Kreiranje narudžbi omogućuje studentima da naruče hranu koju žele  iz današnjeg jelovnika.
+Način provjere | Provjeriti jesu li studenti uspješno kreirali narudžbe te je li njihova narudžba uspješno spremljena u sustavu.
 Prioritet [1-5] | 1
 Izvor | Specifikacija projekta
 
 Identifikator | FZ-3
 -|-
-Zahtjev | Sustav će omogućiti prijavu korisnika putem korisničkog sučelja.
-Obrazloženje | Prijava omogućuje korisnicima pristup funkcionalnostima sustava.
+Zahtjev | Sustav će omogućiti prijavu studenata putem korisničkog sučelja.
+Obrazloženje | Prijava omogućuje studentima pristup funkcionalnostima sustava.
 Način provjere | Provjeriti ako student unese svoje korisničke podatke je li uspješno prijavljen u sustav. Ukoliko nije uspješno prijavljen vraća se na početnu stranicu i ponavlja unos.
 Prioritet [1-5] | 1
 Izvor | Specifikacija projekta
