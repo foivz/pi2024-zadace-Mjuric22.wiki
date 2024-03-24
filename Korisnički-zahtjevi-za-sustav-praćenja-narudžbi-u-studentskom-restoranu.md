@@ -1,14 +1,14 @@
-# Uvod
+# 1. Uvod
 
-## Svrha
+## 1.1. Svrha
 SRS dokument ima svrhu definiranja zahtjeva i specifikaciju IS za praćenje naruđbi u studentskom restoranu. Dokument bi trebao detaljno opisati sve osnovne stvari kao što su: funkcionalnosti sustava, uvjete korištenja, sigurnosne zahtjeve, interakciju s korisnicima i ostalim dijelovima poslovne infrastrukture. Ovo su osnovne stvari koje će osigurati da svi sudionici imaju jasno razumijevanje i očekivanja od IS-a . Ovaj dokument je namijenjen svim timovima koji će razvijati softversko rješenje. Tu spadaju: projektanti, programeri, testeri, itd. Isto tako ovaj dokument je namijenjen upravi SCVZ-a koji će nadgledati ovaj projekt. 
 
 
-## Opseg
+## 1.2. Opseg
 Problemska domena kojom se rješenje bavi je sustav za praćenje narudžbi u studentskom restoranu. Softversko rješenje će se upotrebljavati u smislu poboljšanja usluga i prehrane za studente u restoranu. Ime softverskog rjšenja koje će se koristiti kroz dokument jest "SZUUP". SZUUP je  potpuno novo rješenje. SZUUP će omogućiti da studenti sami stvore narudžbe, ocjenjuju te narudžbe, pregledavati će je li studenti imaju pravo pristupa, te će im omogućiti praćenje narudžbi. SZUUP će raditi samo kao podrška te ne će imati nikakvog utjeacaja u samoj pripremi hrane, posluživanju i ocjenjivanju. SZUUP će dovesti do sljedećih unaprjeđenja: poboljšano i lakše upravljanje narudžbama, povećanje zadovoljstva korisnika, uvođenje recenzija i nagrađivanja, optimizaciju procesa u restoranu te će omogućiti podatke o preferencijama korisnika.
 
 
-## Definicije, akronimi i skraćenice
+## 1.3. Definicije, akronimi i skraćenice
 - SRS (Software Requirements Specification): Dokument koji definira zahtjeve i specifikacije softverskog rješenja.
 - SZUUP (Softver za unaprijeđenje usluga i prehrane): Naziv softverskog rješenja.
 - Ocjena/Recenzija: Proces ocjenjivanja obroka od strane korisnika sustava.
@@ -19,7 +19,7 @@ Problemska domena kojom se rješenje bavi je sustav za praćenje narudžbi u stu
 - Zlouporaba sustava: Neovlašteno korištenje ili manipulacija funkcionalnostima sustava u svrhu vlastite koristi ili štete drugima.
 
 
-## Reference
+## 1.4. Reference
 Popis svih bitnih dokumenata, web stranica, standarda i drugih specifikacija koji se spominju u SRS dokumentu:
 - Informacijski sustav studentskih prava (ISSP). Službena web stranica: [www.issp.hr](https://issp.srce.hr)
 - IEEE Standard for Software Requirements Specifications (IEEE Std 830-1998). IEEE standardni dokument: [IEEE Std 830-1998, (https://ieeexplore.ieee.org/document/720574)
@@ -27,7 +27,7 @@ Popis svih bitnih dokumenata, web stranica, standarda i drugih specifikacija koj
 - Dokumentacija studentskog restorana. Interna dokumentacija studentskog restorana, izdana od strane SCVZ-a
 
 
-## Struktura dokumenta
+## 1.5. Struktura dokumenta
 Ostatak dokumenta organiziran je u skladu s tipičnom strukturom SRS dokumenta. SLijedi kratak opis kako je dokument organiziran i što sadrži:
 - Uvod: U ovom dijelu nalazi se uvodni opis dokumenta, njegova svrha, opseg te definicije osnovnih pojmova.
 - Opis projekta: Ovaj dio sadrži detaljniji opis projekta. Sadrži sljedeće: njegovu svrhu, kontekst, ciljeve, glavne dionike i korisnike sustava.
@@ -35,14 +35,14 @@ Ostatak dokumenta organiziran je u skladu s tipičnom strukturom SRS dokumenta. 
 - Doradit jos kako budem isao 
 
 
-# Općeniti opis
+# 2. Općeniti opis
 
 
-## Perspektiva proizvoda
+## 2.1. Perspektiva proizvoda
 SZUUP je softversko rješenje koje će biti dio većeg sustava. Biti će implementiran u veći sustav SCVZ. SZUUP unutar cijelog SCVZ sustava će biti usmjeren na upravljanje narudžbama i recenzijama u studentskom restoranu. Iako je sustav samostalan (u dijelu studentskog restorana) on će imati sučelje s drugim sustavima te će koristiti vanjske sustave i softver. Odnos zahtjeva cjelokupnog sustava i našeg softverskog rješenja su spojeni. Odnosno npr. SZUUP će biti spojen s ISSP sustavnom kako bi mogao provjeravati valjanost podataka s kojima se studenti prijavljuju u sustav, naše softversko rješenje će isto tako biti spojeno sa SCVZ. Neki od vanjskih sustava ili softvera koje će SZUUP koristiti su neke baze podataka koje bi služile za spremanje narudžbi, baze podataka gdje bi bili pohraneni svi meni i ostali proizvodi. Koristiti će i web servise ili API-je za dodjeljivanje kupona studentima koji su odradili ocjenjivanje. Također koristit će se neki web servisi ili API-ji koji će služiti za plaćanje narudžbi. Te naposljetku neki OS koji služi za samo pokretanje SZUUP-a. U slučaju da se koristi neka vrsta hardvera ili komunikacijskih tehnologija, onda bi mogli koristiti TCP/IP protokole kako bi  komunicirali sa poslužiteljom. Isto tako moguće da bi se koristilo i NFC za karitčno ili mobilno plaćanje.
 
 
-## Funkcije proizvoda
+## 2.2. Funkcije proizvoda
 Glavne funkcije koje bi naše softversko rješenje tbalo imati su:
 - Upravljanje narudžbama: Trebalo bi se omogućiti korisnicima da mogu kreirati, obrisati i pregledati narudžbe koje su krirali. Sve narudžbe koje su kreirane u sustavu i predane u proizvodnju bi se trebale pratiti kako bi studenti i zaposlenici znali koje je stanje pojedine narudžbe.
 - Recenziranje/bodovanje: Treba se dopustiti studentima koji su naručili neku narudžbu da je mogu i ocjeniti na temelju okusa i količine (studenti mogu samo ocjeniti narudžbu koju su naručili). Te potrebno je omogučiti postavljanje komentara.
@@ -52,32 +52,40 @@ Glavne funkcije koje bi naše softversko rješenje tbalo imati su:
 - Tjedni plan: Kalendar na kojem piše koji su meni dostupni za pojedini dan.
 
 
-## Karakteristike korisnika
+## 2.3. Karakteristike korisnika
 Neke grupe korisnika koji će koristiti softversko rješenje su: studenti, zaposlenici, neki administratori.
 - Studenti: Neke opće karakteristike su korištenje usluga koje nudi menza, idu na fakultet. Razlike između studenata su: različite razine računalne pismenosti, iskustva u raznim područjima života, obrazovanje. Predviđena učestalost korištenja softverskog rješenja jest varirajuća. Neki student može koristiti jednom svakodnevno dok neki mogu koristiti i više puta u danu. Razina dozvola jest najniža. Omogućeno im je samo korištenje rješenja za stvaranje i upravljanje vlastitim narudžbama te ostavljanje recenzija. Neke funkcije koje će koristiti su: upravljanje narudžbama, recenziranje/bodovanje, povratna informacija.
 - Zaposlenici: Opće karakteristike su rad u studentskom restoranu. Mogu se razlikovati prema radnom iskustvu, stažu i tehničkoj pismenosti. Neki zaposlenici su potpuno nepismeni s tehnologijom, dok drugi imaju neke računalne vještine. Predviđena učestalost korištenja softverskog rješenja jest da će zaposlenici koristiti sustav tijekom radnog vremena, svakodnevno. Razina dozvola jest srednja. Zaposlenici će imati pristup upravljanju narudžbama, praćenje statusa narudžbi, te evidenciju uobičajenih narudžbi. Neke funkcije koje će koristiti su: tjedni plan, upravljanje narudžbama.
 - Administratori: Opće karakteristike jesu da su oni osobe odgovorne za održavanje i administraciju softverskog rješenja. Razlike su različite napredne tehničke vještine i iskustvo. Predviđena učestalost korištenja je da administratori će koristiti sustav prema potrebi. Razina dozvola je najveća. Administratori će imati pristup svim funkcijama sustava, uključujući administraciju korisnika, postavki sustava i sigurnosti.
 
 
-## Ograničenja
+## 2.4. Ograničenja
 Neki aspekti koji mogu djelovati ograničavajuće na razvoj softverskog rješenja su:
 - Zakonske i korporativne propise i regulative. GDPR odredbe. TO je neka potreba za poštivanjem zahtjeva vezanih uz zaštitu osobnih podataka korisnika u ovom slučaju studenata. Neki zakoni o plaćanju. Kako ne bi došlo do curenja podataka o bankovnim podatcima studenata. Te još kao dodatak neke implementacije sigurnosnih politika ili zakona kako bi se osigurala zaštita podataka korisnika i osjetljivih informacija.
 - Hardverska ograničenja. Povezivost odnosno osiguravanje da će softversko rješenje funkcionirati te njegove performanse ostati iste čak i u uvjetima s ograničenom ili nestabilnom internet vezom te ostalim neočekivanim uvjetima. 
 - Prilagodba drugim sustavima. Odnosno interakcija s postojećim sustavima. Potrebno je integrirati softversko rješenje s postojećim IS i bazama podataka kako bi se osigurala kompatibilnost te mogućnosti komunikacije. Te ako je neki sustav zastarjeo potrebna je promjena.
 
 
-## Pretpostavke i ovisnosti
+## 2.5. Pretpostavke i ovisnosti
 Nekoliko pretpostavki i otvorenih pitanja koji mogu utjecati na zahtjeve navedene u dokumentu:
 - Postoji mogućnost da se zakonski propisi vezani za zaštitu osobnih podataka promijene ili ažuriraju. Te otovreno pitanje bi bilo: kako će promjene u zakonskoj regulativi utjecati na zahtjeve vezane uz sigurnost i zaštitu podataka u softverskom rješenju?
 - Moguće je da će korisničke potrebe i preferencije evoluirati tijekom vremena. Otvoreno pitanje je: kako će potencijalne promjene u korisničkim potrebama i očekivanjima utjecati na zahtjeve vezane uz funkcionalnosti softverskog rješenja?
 - Promjene u financijskim okolnostima  ili budžetu mogu utjecati na raspoloživi proračun za razvoj softvera. Otvoreno pitanje je: kako bi promjene u budžetu utjecale na prioritetizaciju zahtjeva i opseg projekta?
 
-## Ostalo
+## 2.6. Ostalo
 Jedan dodatni aspekt koji pada na pamet bi bio:
 - Korisnička podrška. Trebalo bi razmotriti kako da se pruži potrebne korisničke podrške i rješavanje problema korisnika, ako ih ima. Isto tako ako je potrebno kontaktiranje podrške. Tiskanje ili neki online priručnici za korištenje softverskog rješenja, često postavljana pitanja i sl.
 
-# Funkcionalni zahtjevi
+# 3. Funkcionalni zahtjevi
 Identifikator | FZ-1
+-|-
+Zahtjev | Sustav će omogućiti prijavu korisnika putem korisničkog sučelja.
+Obrazloženje | Prijava omogućuje korisnicima pristup funkcionalnostima sustava.
+Način provjere | Provjeriti ako student unese svoje korisničke podatke je li uspješno prijavljen u sustav. Ukoliko nije uspješno prijavljen vraća se na početnu stranicu i ponavlja unos.
+Prioritet [1-5] | 1
+Izvor | Specifikacija projekta
+
+Identifikator | FZ-2
 -|-
 Zahtjev | Sustav će omogućiti prijavu korisnika putem korisničkog sučelja.
 Obrazloženje | Prijava omogućuje korisnicima pristup funkcionalnostima sustava.
