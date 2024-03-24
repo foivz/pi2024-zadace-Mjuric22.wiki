@@ -160,3 +160,5 @@ Izvor | Specifikacija projekta
 U inicijalnoj verziji softvera planira se realizacija svih funkcionalnih zahtjeva navedenih kako bi se osigurala osnovna funkcionalnost sustava.
 
 # 4. Nefunkcionalni zahtjevi 
+## 4.1. Izgled softvera
+- NFZ-1 Sučelje sustava mora biti intuitivno i korisniku prijateljsko.
