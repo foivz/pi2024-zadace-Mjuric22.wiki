@@ -116,6 +116,9 @@ Način provjere | Provjeriti je li studentima omogućeno ocjenjivanje obroka te 
 Prioritet [1-5] | 2
 Izvor | Specifikacija projekta
 
+
+Skica zaslona ocjenjivanja jela: https://github.com/foivz/pi2024-zadace-Mjuric22/blob/master/Documentation/66309495-7a61-4e27-b9ec-0ca203954198.jpg
+
 Identifikator | FZ-6
 -|-
 Zahtjev | Sustav će omogućiti dodjeljivanje poklon bodova studentima nakon ocjenjivanja obroka.
