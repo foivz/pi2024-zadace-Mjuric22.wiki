@@ -161,4 +161,4 @@ U inicijalnoj verziji softvera planira se realizacija svih funkcionalnih zahtjev
 
 # 4. Nefunkcionalni zahtjevi 
 ## 4.1. Izgled softvera
-- NFZ-1 Sučelje sustava mora biti intuitivno i korisniku prijateljsko.
+- NFZ-1 Sučelje sustava mora biti intuitivno i studentu jednostavno za korištenje.
