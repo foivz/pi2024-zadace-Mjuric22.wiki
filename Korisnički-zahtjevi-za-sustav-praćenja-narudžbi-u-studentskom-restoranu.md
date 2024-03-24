@@ -76,4 +76,4 @@ Nekoliko pretpostavki i otvorenih pitanja koji mogu utjecati na zahtjeve naveden
 Jedan dodatni aspekt koji pada na pamet bi bio:
 - Korisnička podrška. Trebalo bi razmotriti kako da se pruži potrebne korisničke podrške i rješavanje problema korisnika, ako ih ima. Isto tako ako je potrebno kontaktiranje podrške. Tiskanje ili neki online priručnici za korištenje softverskog rješenja, često postavljana pitanja i sl.
 
-
+# Funkcionalni zahtjevi
