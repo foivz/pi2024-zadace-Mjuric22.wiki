@@ -182,7 +182,7 @@ U inicijalnoj verziji softvera planira se realizacija svih funkcionalnih zahtjev
 - NFZ-4 Softver mora imati brzo vrijeme odziva prilikom interakcije korisnika, osiguravajući nesmetano i fluidno korisničko iskustvo.
 
 ## 4.4.	Izvođenje softvera i okruženje
-- NZF-5 Softver će biti izvediv na operacijskim sustavima Windows 10, macOS Big Sur i Ubuntu 20.04 LTS.
+- NZF-5 Softver će biti izvediv na operacijskim sustavima Windows 10, macOS Big Sur i Ubuntu 20.04 LTS, Android, IOS.
 
 ## 4.5.	Sigurnost i privatnost
 - NZF-6 Softver će implementirati sustav autentikacije koji omogućuje samo ovlaštenim korisnicima (nastavnicima) pristup rezultatima praćenja studenata.
