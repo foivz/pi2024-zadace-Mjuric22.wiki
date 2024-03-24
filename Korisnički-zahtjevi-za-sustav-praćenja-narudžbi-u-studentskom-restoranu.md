@@ -60,10 +60,13 @@ Neke grupe korisnika koji će koristiti softversko rješenje su: studenti, zapos
 
 
 ## Ograničenja
-<Navesti aspekte problemske domene i samog rješenja koji mogu djelovati ograničavajuće na razvoj softverskog rješenja. To može uključivati: zakonske i korporativne propise i regulative (npr. GDPR odredbe, fiskalizacija, sigurnosne politike, i sl.); hardverska ograničenja (npr. u razvoju za male uređaje – baterija, memorija, procesor, povezivost, i sl.); potrebu za prilagodbom drugim sustavima (npr. interakcija s postojećim i potencijalno zastarjelim sustavima); sigurnosnu kritičnost aplikacije (npr. u slučaju da aplikacija upravlja opasnim strojevima, medicinskim uređajima, ili radi sa osjetljivim i povjerljivim podacima, i sl.); zahtjeve za pouzdanošću (npr. može biti zahtijevano korištenje određenog pristupa, alata praksi i standarda u programiranju, modeliranju i testiranju softverskog rješenja i sl.) >
+Neki aspekti koji mogu djelovati ograničavajuće na razvoj softverskog rješenja su:
+- Zakonske i korporativne propise i regulative. GDPR odredbe. TO je neka potreba za poštivanjem zahtjeva vezanih uz zaštitu osobnih podataka korisnika u ovom slučaju studenata. Neki zakoni o plačanju. Kako ne bi došlo do curenja podataka o bankovnim podatcima studenata. Te još kao dodatak neke implementacije sigurnosnih politika ili zakona kako bi se osigurala zaštita podataka korisnika i osjetljivih informacija.
+-Hardverska ograničenja. Povezivost odnosno osiguravanje da će softversko rješenje funkcionirati te njegove performanse ostati iste čak i u uvjetima s ograničenom ili nestabilnom internet vezom te ostalim neočekivanim uvjetima. 
+-Prilagodba drugim sustavima. Odnosno interakcija s postojećim sustavima. Potrebno je integrirati softversko rješenje s postojećim IS i bazama podataka kako bi se osigurala kompatibilnost te mogućnosti komunikacije. Te ako je neki sustav zastarjeo potrebna je promjena.
 
 
-Pretpostavke i ovisnosti
+## Pretpostavke i ovisnosti
 <Navedite pretpostavke i otvorena pitanja (za razliku od poznatih činjenica) čiji naknadni ishod može utjecati na zahtjeve navedene u ovom dokumentu. To su vrlo često okolnosti koje nisu pod našom odgovornosti (npr. ako postoji vjerojatna mogućnost ili najava promjene zakonske regulative koja će rezultirati modificiranjem definiranih zahtjeva; ili izlazak nove verzije API-ja o kojem naš softver ovisi).>
 
 
