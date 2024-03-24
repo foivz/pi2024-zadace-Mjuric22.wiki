@@ -79,13 +79,21 @@ Jedan dodatni aspekt koji pada na pamet bi bio:
 # 3. Funkcionalni zahtjevi
 Identifikator | FZ-1
 -|-
-Zahtjev | Sustav će omogućiti prijavu korisnika putem korisničkog sučelja.
-Obrazloženje | Prijava omogućuje korisnicima pristup funkcionalnostima sustava.
-Način provjere | Provjeriti ako student unese svoje korisničke podatke je li uspješno prijavljen u sustav. Ukoliko nije uspješno prijavljen vraća se na početnu stranicu i ponavlja unos.
+Zahtjev | Sustav će omogućiti studentima pregledavanje jelovnika s dostupnim meniima za dan.
+Obrazloženje | Pregled jelovnika omogućuje studentima pregled ponude hrane za dan.
+Način provjere | Provjeriti je li studentima omogućen pregled jelovnika putem korisničkog sučelja i je li prikazan današnji jelovnik.
 Prioritet [1-5] | 1
 Izvor | Specifikacija projekta
 
 Identifikator | FZ-2
+-|-
+Zahtjev | Sustav će omogućiti korisnicima kreiranje narudžbi iz dostupnog jelovnika za dan.
+Obrazloženje | Kreiranje narudžbi omogućuje korisnicima da naruče hranu koju žele  iz današnjeg jelovnika.
+Način provjere | Provjeriti jesu li korisnici uspješno kreirali narudžbe te je li njihova narudžba uspješno spremljena u sustavu.
+Prioritet [1-5] | 1
+Izvor | Specifikacija projekta
+
+Identifikator | FZ-3
 -|-
 Zahtjev | Sustav će omogućiti prijavu korisnika putem korisničkog sučelja.
 Obrazloženje | Prijava omogućuje korisnicima pristup funkcionalnostima sustava.
