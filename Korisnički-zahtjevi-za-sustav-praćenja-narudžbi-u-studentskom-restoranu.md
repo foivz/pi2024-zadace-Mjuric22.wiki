@@ -178,7 +178,7 @@ U inicijalnoj verziji softvera planira se realizacija svih funkcionalnih zahtjev
 
 # 5. Skice zaslona
 ## 5.1. Skica zaslona prijave studenta
-![image](https://github.com/foivz/pi2024-zadace-Mjuric22/assets/162472875/c8e649c6-d8d2-4097-a931-4b715c5603e6)
+![image](https://github.com/foivz/pi2024-zadace-Mjuric22/assets/162472875/ccc9e71b-fae5-435c-9cd2-7319aff6b553)
 
 ## 5.2. Skica zaslona ocjenjivanja jela
 ![image](https://github.com/foivz/pi2024-zadace-Mjuric22/assets/162472875/c2299fa9-16bb-42ce-a500-e073b2224e0e)
