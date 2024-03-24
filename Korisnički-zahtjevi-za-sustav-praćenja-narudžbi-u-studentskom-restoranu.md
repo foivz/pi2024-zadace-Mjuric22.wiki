@@ -94,21 +94,13 @@ Izvor | Specifikacija projekta
 
 Identifikator | FZ-3
 -|-
-Zahtjev | Sustav će omogućiti zaposlenicima restorana praćenje statusa narudžbi i njihovo evidentiranje.
-Obrazloženje | Praćenje statusa narudžbi omogućuje bolju i učinkovitu organizaciju rada u restoranu te bržu isporuku narudžbi.
-Način provjere | Provjeriti je li zaposlenicima omogućen pristup statusu narudžbi te njegovom mijenjanju. Isto tako provjeriti je li evidencija narudžbi povezana s identifikacijskim brojem korisnika.
-Prioritet [1-5] | 1
-Izvor | Specifikacija projekta
-
-Identifikator | FZ-4
--|-
 Zahtjev | Sustav će omogućiti prikaz svih narudžbi u realnom vremenu.
 Obrazloženje | Prikaz svih narudžbi omogućuje zaposlenicima restorana praćenje trenutnih narudžbi.
 Način provjere | Provjeriti je li korisnicima omogućen prikaz svih narudžbi u realnom vremenu te je li prikaz ažuriran automatski.povezana s identifikacijskim brojem korisnika.
 Prioritet [1-5] | 1
 Izvor | Specifikacija projekta
 
-Identifikator | FZ-5
+Identifikator | FZ-4
 -|-
 Zahtjev | Sustav će omogućiti studentima pregledavanje jelovnika s dostupnim meniima za dan.
 Obrazloženje | Pregled jelovnika omogućuje studentima pregled ponude hrane za dan.
@@ -116,7 +108,7 @@ Način provjere | Provjeriti je li studentima omogućen pregled jelovnika putem 
 Prioritet [1-5] | 2
 Izvor | Specifikacija projekta
 
-Identifikator | FZ-6
+Identifikator | FZ-5
 -|-
 Zahtjev | Sustav će omogućiti studentima ocjenjivanje obroka nakon što su ga naručili i pojeli.
 Obrazloženje | Ocjenjivanje obroka pruža povratne informacije restoranu o kvaliteti hrane.
@@ -124,7 +116,7 @@ Način provjere | Provjeriti je li studentima omogućeno ocjenjivanje obroka te 
 Prioritet [1-5] | 2
 Izvor | Specifikacija projekta
 
-Identifikator | FZ-7
+Identifikator | FZ-6
 -|-
 Zahtjev | Sustav će omogućiti dodjeljivanje poklon bodova studentima nakon ocjenjivanja obroka.
 Obrazloženje | Poklon bodovi se dodjeljuju studentima koji sudjeluju u ocjenjivanju kao neki oblik motivacije na ocjenjivanje.
