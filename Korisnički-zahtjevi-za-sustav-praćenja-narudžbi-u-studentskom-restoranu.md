@@ -184,7 +184,7 @@ U inicijalnoj verziji softvera planira se realizacija svih funkcionalnih zahtjev
 ![image](https://github.com/foivz/pi2024-zadace-Mjuric22/assets/162472875/c2299fa9-16bb-42ce-a500-e073b2224e0e)
 
 ## 5.3. Skica zaslona jelovnika
-![image](https://github.com/foivz/pi2024-zadace-Mjuric22/assets/162472875/5dfc3a67-8843-41b6-b2de-d36fea7b3cb8)
+![image](https://github.com/foivz/pi2024-zadace-Mjuric22/assets/162472875/cf1c51cc-d5b4-4669-9f0d-ec39a3402e18)
 
 ## 5.4. Skica zaslona meni-a
-![image](https://github.com/foivz/pi2024-zadace-Mjuric22/assets/162472875/b346a106-d13e-4923-8b25-0949c13a3651)
+![image](https://github.com/foivz/pi2024-zadace-Mjuric22/assets/162472875/5e8a7963-6fb8-4bbf-834f-9b507fb93384)
