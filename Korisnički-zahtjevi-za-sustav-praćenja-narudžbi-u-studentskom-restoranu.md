@@ -61,9 +61,9 @@ Neke grupe korisnika koji će koristiti softversko rješenje su: studenti, zapos
 
 ## Ograničenja
 Neki aspekti koji mogu djelovati ograničavajuće na razvoj softverskog rješenja su:
-- Zakonske i korporativne propise i regulative. GDPR odredbe. TO je neka potreba za poštivanjem zahtjeva vezanih uz zaštitu osobnih podataka korisnika u ovom slučaju studenata. Neki zakoni o plačanju. Kako ne bi došlo do curenja podataka o bankovnim podatcima studenata. Te još kao dodatak neke implementacije sigurnosnih politika ili zakona kako bi se osigurala zaštita podataka korisnika i osjetljivih informacija.
--Hardverska ograničenja. Povezivost odnosno osiguravanje da će softversko rješenje funkcionirati te njegove performanse ostati iste čak i u uvjetima s ograničenom ili nestabilnom internet vezom te ostalim neočekivanim uvjetima. 
--Prilagodba drugim sustavima. Odnosno interakcija s postojećim sustavima. Potrebno je integrirati softversko rješenje s postojećim IS i bazama podataka kako bi se osigurala kompatibilnost te mogućnosti komunikacije. Te ako je neki sustav zastarjeo potrebna je promjena.
+- Zakonske i korporativne propise i regulative. GDPR odredbe. TO je neka potreba za poštivanjem zahtjeva vezanih uz zaštitu osobnih podataka korisnika u ovom slučaju studenata. Neki zakoni o plaćanju. Kako ne bi došlo do curenja podataka o bankovnim podatcima studenata. Te još kao dodatak neke implementacije sigurnosnih politika ili zakona kako bi se osigurala zaštita podataka korisnika i osjetljivih informacija.
+- Hardverska ograničenja. Povezivost odnosno osiguravanje da će softversko rješenje funkcionirati te njegove performanse ostati iste čak i u uvjetima s ograničenom ili nestabilnom internet vezom te ostalim neočekivanim uvjetima. 
+- Prilagodba drugim sustavima. Odnosno interakcija s postojećim sustavima. Potrebno je integrirati softversko rješenje s postojećim IS i bazama podataka kako bi se osigurala kompatibilnost te mogućnosti komunikacije. Te ako je neki sustav zastarjeo potrebna je promjena.
 
 
 ## Pretpostavke i ovisnosti
