@@ -87,7 +87,7 @@ Izvor | Specifikacija projekta
 
 Identifikator | FZ-2
 -|-
-Zahtjev | Sustav će omogućiti prijavu studenata putem korisničkog sučelja.
+Zahtjev | Sustav će omogućiti prijavu u sustav studenata putem korisničkog sučelja.
 Obrazloženje | Prijava omogućuje studentima pristup funkcionalnostima sustava.
 Način provjere | Provjeriti ako student unese svoje korisničke podatke je li uspješno prijavljen u sustav. Ukoliko nije uspješno prijavljen vraća se na početnu stranicu i ponavlja unos.
 Prioritet [1-5] | 1
@@ -127,7 +127,7 @@ Izvor | Specifikacija projekta
 
 Identifikator | FZ-7
 -|-
-Zahtjev | Sustav će omogućiti generiranje izvještaja o statističkim podacima ocjena obroka.
+Zahtjev | Sustav će omogućiti generiranje izvještaja s podacima ocjena obroka.
 Obrazloženje | Izvještaji pružaju restoranu uvid u preferencije korisnika te pomažu u donošenju odluka oko održavanja pojedinih obroka.
 Način provjere | Provjeriti je li sustav omogućio generiranje izvještaja o ocjenama obroka.
 Prioritet [1-5] | 3
