@@ -161,4 +161,17 @@ U inicijalnoj verziji softvera planira se realizacija svih funkcionalnih zahtjev
 
 # 4. Nefunkcionalni zahtjevi 
 ## 4.1. Izgled softvera
-- NFZ-1 Sučelje sustava mora biti intuitivno i studentu jednostavno za korištenje.
+- NFZ-1 Grafičko sučelje sustava mora biti intuitivno i studentu jednostavno za korištenje.
+
+## 4.2.	Upotrebljivost softvera
+- NZF-2 Softver će pružiti jasne i intuitivne upute i obrasce za unos podataka, posebno prilikom evaluacije rezultata od strane nastavnika.
+
+## 4.3.	Performanse softvera
+- NZF-3 Softver treba imati visoku skalabilnost kako bi podržao rastući broj korisnika i volumen podataka.
+- NFZ-4 Softver mora imati brzo vrijeme odziva prilikom interakcije korisnika, osiguravajući nesmetano i fluidno korisničko iskustvo.
+
+## 4.4.	Izvođenje softvera i okruženje
+- NZF-5 Softver će biti izvediv na operacijskim sustavima Windows 10, macOS Big Sur i Ubuntu 20.04 LTS.
+
+## 4.5.	Sigurnost i privatnost
+- NZF-6 Softver će implementirati sustav autentikacije koji omogućuje samo ovlaštenim korisnicima (nastavnicima) pristup rezultatima praćenja studenata.
